@@ -41,9 +41,9 @@
         NUM {
             display-name = "NUM";
             bindings = <
-                &none     &kp N7    &kp N8    &kp N9    &none         &bt BT_SEL 0   &bt BT_SEL 1 &none    &out OUT_TOG &bt BT_CLR
-                &none     &kp N4    &kp N5    &kp N6    &none         &none          &kp RCTRL  &kp RSHFT  &kp RALT  &kp RGUI
-                &none     &kp N1    &kp N2    &kp N3    &none         &studio_unlock &kp PSCRN  &none      &none     &none
+                &bt BT_CLR &out OUT_TOG &none  &bt BT_SEL 1 &bt BT_SEL 0   &none     &kp N7    &kp N8    &kp N9    &none
+                &kp LGUI  &kp LALT  &kp LSHFT &kp LCTRL &none           &none     &kp N4    &kp N5    &kp N6    &none
+                &none     &none     &none     &kp PSCRN &studio_unlock  &none     &kp N1    &kp N2    &kp N3    &none
                           &none     &kp N0    &none                   &none     &none
             >;
         };
@@ -51,10 +51,10 @@
         SYM {
             display-name = "SYM";
             bindings = <
-                &kp GRAVE &kp EXCL  &kp LBRC  &kp RBRC  &kp HASH      &kp QMARK &kp LBKT  &kp RBKT  &kp PLUS   &kp AT
-                &kp AMPS  &kp CARET &kp EQUAL &kp UNDER &kp DLLR      &kp APOS  &kp LPAR  &kp RPAR  &kp SEMI   &kp COLON
-                &kp TILDE &kp LT    &kp PIPE  &kp MINUS &kp GT        &kp FSLH  &kp STAR  &kp DOT   &kp DQT    &none
-                          &none     &kp BSLH  &kp PRCNT               &none     &none
+                &kp LBKT &kp HASH  &kp STAR  &kp DLLR  &kp PIPE      &kp BSLH &kp SEMI  &kp CARET  &kp GRAVE   &kp RBKT
+                &kp LPAR  &kp QMARK &kp MINUS &kp APOS &kp LT      &kp GT  &kp DQT  &kp COLON  &kp FSLH   &kp RPAR
+                &none &kp EQUAL &kp AT  &kp LBRC &kp TILDE        &none   &kp RBRC  &kp UNDER &kp PLUS    &none
+                          &kp AMPS     &kp EXCL  &kp PRCNT               &none     &none
             >;
         };
 
